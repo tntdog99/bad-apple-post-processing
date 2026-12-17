@@ -27,7 +27,7 @@ while True:
         break
     
     if get_close_enough(frame[detect_pos], color_to_detect, close_enough):
-        cv2.imwrite(save_path/f"{frame_number}.png")
+        cv2.imwrite(save_path/f"frame_{frame_number}.png")
         print(f'found frame {frame_number} at {timedelta(milliseconds=video_time)}')
 
 
